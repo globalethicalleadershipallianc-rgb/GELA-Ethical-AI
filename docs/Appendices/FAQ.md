@@ -1,5 +1,7 @@
 # GELA FAQ v1.0
 
+> **Status: proposed information.** This FAQ describes intended or proposed arrangements. It does not confirm that membership, funding, HUMANE, voting, or privacy services are operational. Verify availability and terms with GELA before relying on them.
+
 ---
 
 ## General Questions
@@ -14,7 +16,7 @@ No. GELA is apolitical. We welcome members from all countries and political syst
 
 ### How is GELA funded?
 
-Through membership fees, donations, and grants. All finances are transparent and recorded on-chain.
+The proposed funding model includes membership fees, donations, and grants. This repository does not verify active funding or on-chain financial records.
 
 ---
 
@@ -22,9 +24,11 @@ Through membership fees, donations, and grants. All finances are transparent and
 
 ### How do I become a member?
 
-Apply online, pay the membership fee, and sign the charter. You will receive a membership NFT.
+The proposed process is to apply, complete any confirmed membership requirements, and sign the charter. This repository does not contain a verified application service, payment process, or membership NFT.
 
 ### What are the membership types?
+
+The categories and rates below are proposals in the membership guidelines, not verified active offers:
 
 - **Sovereign** (countries): $10,000/year – Council seat, full voting
 - **Associate** (NGOs/universities): $1,000/year – Observer status
@@ -41,15 +45,15 @@ Yes, if you are nominated as an honorary member.
 
 ### What is HUMANE?
 
-HUMANE is GELA's war prevention system with 6 layers: sensors, ECE, hardlock, mediation, PVT, and monitoring.
+HUMANE is a proposed war-prevention system described in the technical blueprint. Its six proposed layers are sensors, an Ethical Consequence Engine (ECE), an ethical hardlock, mediation, the People's Veto Token (PVT), and monitoring. This repository does not contain an implementation.
 
 ### How does the People's Veto work?
 
-Any member can propose a veto against a war. If 51% of votes cast are vetoes, the war is stopped.
+The documents propose a veto process with a 51% threshold. This repository does not implement voting or have authority to stop a war.
 
 ### Is my vote private?
 
-Yes. We use zero-knowledge proofs (ZK-proofs) for voter anonymity.
+The blueprint proposes zero-knowledge proofs for voter privacy. No voting or ZK-proof implementation is present in this repository, so vote privacy is not provided or verified here.
 
 ---
 
@@ -57,13 +61,14 @@ Yes. We use zero-knowledge proofs (ZK-proofs) for voter anonymity.
 
 ### Who controls GELA?
 
-No single entity. GELA is governed by its members through the Council and the People's Veto.
+The charter describes a member and Council governance model. This repository does not verify that those governance processes or the People's Veto are operational.
 
 ### How are decisions made?
 
-- War decisions: People's veto (51% threshold)
-- Strategic decisions: Council vote (2/3 majority)
-- Budget: Council vote (simple majority)
+- The documents propose a People's Veto with a 51% threshold for war-related proposals.
+- The charter proposes Council votes for strategic decisions.
+
+These are documented proposals, not implemented decision systems. The charter also proposes simple-majority Council votes on budget decisions.
 
 ---
 

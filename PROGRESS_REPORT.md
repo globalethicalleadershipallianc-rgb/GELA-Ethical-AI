@@ -1,64 +1,40 @@
-# 🌍 GELA + ASI – Progress Report
+# GELA + ASI — Progress Report
 
 **Global Ethical Leadership Alliance (GELA)**  
 *Justice is Worship | Unity is Strength | Humanity is Destiny*
 
-**Founder:** Muhammad Abdullah Al Saon
+## Repository status
 
----
+**Reviewed: 18 December 2026**
 
-## Current Status (May 2026)
+This repository currently contains GELA's vision and framework documentation, a static HTML website, and a GitHub Pages deployment. The repository does not contain evidence of a working AI system. This status describes the contents of this repository; it does not make claims about work that may exist elsewhere.
 
-GELA is an **open-source, ethical, multi-agent AI system** designed to prioritize truth, justice, and human flourishing.
+| Area | Verified status |
+|---|---|
+| Ethical framework | Documented |
+| Governance charter | Proposed; not ratified |
+| Membership | Not open; terms and services not verified |
+| AGES training | Draft curriculum; training and certification not verified |
+| AI architecture | Proposed in documentation; implementation not present |
+| Multi-agent system | Not implemented in this repository |
+| Model training or inference | Not implemented in this repository |
+| API backend | Not implemented in this repository; API reference is a proposal |
+| Database or memory | Not implemented in this repository |
+| Search, calculator, or file-reader tools | Not implemented in this repository |
+| Streamlit interface | Not implemented in this repository |
+| Website | Static `index.html`; GitHub Pages is configured |
+| Automated application tests | No test suite found |
+| GitHub Actions | SLSA provenance workflow; no application build or test workflow found |
 
-It is not yet ASI, but it is building a strong ethical foundation toward safe and beneficial future superintelligence.
+Earlier claims that the agents, ChromaDB memory, tools, or Streamlit interface were complete are withdrawn: no corresponding implementation or test evidence was found in the repository audit.
 
-### ✅ Completed Features (v1.0)
+## Development status
 
-| Layer              | Component                                | Status      |
-|--------------------|------------------------------------------|-------------|
-| Agent Layer        | Researcher, Fact-Checker, Writer, Critic, Ethics | ✅ Complete |
-| Memory Layer       | Short-term + Long-term (ChromaDB)        | ✅ Complete |
-| Tool Layer         | Search, Calculator, File Reader          | ✅ Complete |
-| UI Layer           | Streamlit Web Interface + Feedback       | ✅ Complete |
-| Infrastructure     | GitHub, Documentation, GitHub Pages      | ✅ Complete |
+GELA's vision and ethical principles are documented. The technical designs in this repository are proposals, not evidence of deployed systems. Future implementation work should be accompanied by source code, tests, and verifiable deployment or evaluation evidence before being described as complete.
 
----
+## Vision
 
-## Reality of ASI
-
-- **ASI does not exist yet** anywhere in the world.
-- We are still in the transition from Narrow AI toward early AGI.
-- Expert predictions for ASI generally range from **2045 to 2070+**.
-- Major players: OpenAI, Google DeepMind, Anthropic, xAI, and others.
-
-**GELA's Position:**  
-GELA is **not ASI**.  
-GELA is a **foundation** and **ethical blueprint** for the development of safe, transparent, and beneficial future superintelligence.
-
----
-
-## GELA's Vision for ASI
-
-We do not know exactly when ASI will arrive.
-
-But we believe we know **how** it should be built:
-
-- **Open Source** — No hidden corporate control  
-- **Ethically Aligned** — With strong, auditable guardrails for humanity  
-- **Transparent** — Open to public scrutiny and verification  
-- **Human-Centric** — Designed to serve all of humanity, not just a few elites  
-
-GELA is the first practical step toward this vision.
-
----
-
-**Final Words**
-
-GELA is still small, but its purpose is clear.  
-
-We are not racing to build the most powerful AI.  
-We are working to build the **most ethical** one.
+GELA aims to advance ethical leadership and responsible technology. This is a statement of intent, not a claim that the proposed AI or HUMANE systems are operational.
 
 **Justice is Worship.**  
 **Unity is Strength.**  

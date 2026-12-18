@@ -2,11 +2,13 @@
 
 **Global Ethical Leadership Alliance**
 
+> **Status: proposal only.** This white paper describes a proposed architecture and does not establish that its AI agents, sensors, backend, database, or smart contracts have been implemented, tested, or deployed. The technology choices below are proposed, not a verified production stack.
+
 ---
 
 ## Executive Summary
 
-GELA is a decentralized, open-source movement for ethical leadership and war prevention. It combines:
+GELA is a decentralized, open-source movement for ethical leadership and war prevention. Its proposed scope includes:
 
 - A multi-agent AI system for ethical decision-making
 - A blockchain-based voting mechanism (People's Veto Token)
@@ -17,25 +19,20 @@ GELA is a decentralized, open-source movement for ethical leadership and war pre
 
 ## Problem Statement
 
-### Current Global Conflict Statistics
+### Evidence baseline
 
-| Indicator | Number |
-|-----------|--------|
-| Active armed conflicts | 50+ |
-| Civilian deaths (2025) | 200,000+ |
-| Refugees and displaced persons | 100 million+ |
-| Countries with conflict early warning | < 20% |
+This document does not provide cited sources for a quantitative conflict baseline. Verify and cite current authoritative sources before using statistics to support decisions or public claims.
 
-### Failure of Existing Systems
+### Challenges the proposal aims to address
 
-- UN Security Council veto paralysis
-- Lack of real-time conflict detection
-- No direct people participation
-- Slow diplomatic response
+- Limitations of existing international decision-making processes
+- Challenges in timely conflict information and response
+- The goal of meaningful community participation
+- The goal of timely, accountable mediation
 
 ---
 
-## Solution Architecture
+## Proposed architecture
 
 ### GELA + HUMANE System Overview
 
@@ -56,7 +53,7 @@ GELA is a decentralized, open-source movement for ethical leadership and war pre
 
 ---
 
-## Technology Stack
+## Proposed technology choices
 
 | Layer | Technology |
 |-------|-----------|

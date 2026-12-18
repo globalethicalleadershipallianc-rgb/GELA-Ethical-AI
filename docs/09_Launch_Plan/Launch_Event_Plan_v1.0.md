@@ -1,5 +1,7 @@
 # GELA Launch Event Plan v1.0
 
+> **Status: proposal, not an event record.** The date and agenda below are planning details only. This document does not verify that the event occurred or that any listed activity, speaker, venue, or funding was confirmed.
+
 ---
 
 ## Event Details

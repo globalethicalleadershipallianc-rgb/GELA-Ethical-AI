@@ -8,7 +8,7 @@
 
 **🔗 [Visit GELA Website](https://globalethicalleadershipallianc-rgb.github.io/GELA-Ethical-AI/)**
 
-Once GitHub Pages is enabled in repository settings, the website will be live and accessible to the world.
+GitHub Pages is configured to publish the static website from the `main` branch.
 
 ---
 
@@ -120,11 +120,22 @@ git push origin feature/your-feature
 
 ```
 GELA-Ethical-AI/
-├── index.html              # Official website
-├── README.md               # This file
+├── .github/                # Issue templates and SLSA workflow
+├── docs/                   # Vision and proposed technical designs
+├── index.html              # Static website
+├── README.md               # Project overview
+├── PROGRESS_REPORT.md      # Verified repository status
 ├── CONTRIBUTING.md         # Contribution guidelines
-└── docs/                   # Additional documentation
+├── SECURITY.md             # Security reporting guidance
+├── LICENSE
+└── GELA_As-Siyadah_Book1-1.docx
 ```
+
+---
+
+## Implementation Status
+
+This repository currently contains documentation and a static website. It does not contain an implemented AI agent system, API backend, database, or automated application test suite. See [the progress report](PROGRESS_REPORT.md) for the audited status; technical designs in `docs/` are proposals, not evidence of deployed systems.
 
 ---
 
@@ -173,4 +184,4 @@ This project is open-source and shared under principles of ethical stewardship. 
 
 ---
 
-*Last Updated: May 21, 2026*
+*Repository status reviewed: December 18, 2026*
