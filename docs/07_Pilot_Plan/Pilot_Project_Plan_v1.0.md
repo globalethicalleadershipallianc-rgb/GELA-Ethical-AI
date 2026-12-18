@@ -2,6 +2,8 @@
 
 **Location:** Cox's Bazar-Teknaf border, Bangladesh
 
+> **Status: proposal only.** The timeline, targets, location, and budget below are planning assumptions, not verified deployments or results. This repository does not establish that the pilot was approved, funded, or conducted.
+
 ---
 
 ## Timeline

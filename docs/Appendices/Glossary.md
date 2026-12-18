@@ -22,7 +22,7 @@
 
 ## E
 
-**ECE** – Ethical Consequence Engine. AI system that simulates war consequences.
+**ECE** – Ethical Consequence Engine. A proposed AI component for simulating consequences; no implementation or evaluation is present in this repository.
 
 **Ethical Kernel** – Six axioms (Tawhid, Adl, Amanah, Ilm, Rahmah, Shura) forming GELA's moral foundation.
 
@@ -36,7 +36,7 @@
 
 ## H
 
-**HUMANE** – Holistic Universal Mechanism for Absolute Nonviolence & Ethics. GELA's war prevention system.
+**HUMANE** – Holistic Universal Mechanism for Absolute Nonviolence & Ethics. GELA's proposed war-prevention system; it is not implemented in this repository.
 
 ---
 

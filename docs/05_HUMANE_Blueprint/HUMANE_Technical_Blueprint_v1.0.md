@@ -2,6 +2,8 @@
 
 **Holistic Universal Mechanism for Absolute Nonviolence & Ethics**
 
+> **Status: proposal only.** This blueprint is not an implemented or validated system. The architecture, sample code, technology choices, thresholds, and deployment instructions below are illustrative. No source code, evaluation data, deployment, or independent security-audit report for HUMANE is present in this repository.
+
 ---
 
 ## Architecture Overview
@@ -25,11 +27,11 @@
 
 ### Components
 
-- IoT nodes: Acoustic + seismic sensors (10+ units)
-- Satellite API integration: Real-time military movement detection
-- Social media NLP: Automated monitoring of conflict-related posts
+- Proposed IoT nodes for acoustic and seismic data
+- Proposed satellite data integration
+- Proposed NLP for conflict-related public information
 
-### Data Structure
+### Illustrative data structure
 
 ```json
 {
@@ -52,7 +54,7 @@
 - Model: War simulation with casualty prediction
 - Training data: Historical conflicts (SIPRI, ACLED)
 
-### Key Functions
+### Illustrative pseudocode
 
 ```python
 def simulate(conflict_data):
@@ -67,9 +69,7 @@ def simulate(conflict_data):
 
 ### Performance
 
-- Inference time: < 2 seconds
-- Accuracy: 85% (historical validation)
-- Confidence score: 0.70-0.95
+No measured performance or accuracy results are available in this repository. Inference time, accuracy, and confidence thresholds must be established through documented evaluation before being presented as achieved results.
 
 ---
 
@@ -135,9 +135,7 @@ War stops if: Veto Percentage ≥ 51
 
 ### Contract Address (Mainnet)
 
-```
-PVT_CONTRACT_ADDRESS: 0x1234567890AbCdEf1234567890AbCdEf123456
-```
+No deployed mainnet contract address is verified or provided.
 
 ---
 
@@ -159,6 +157,8 @@ PVT_CONTRACT_ADDRESS: 0x1234567890AbCdEf1234567890AbCdEf123456
 ---
 
 ## Deployment Guide
+
+The commands below are conceptual examples only. The referenced `humane-contract`, `humane-backend`, and `humane-dashboard` projects are not present in this repository; these commands cannot be run from this checkout.
 
 ### Smart Contract Deployment
 
@@ -201,9 +201,7 @@ SATELLITE_API_KEY=your_key
 
 ## Security Audit
 
-- Firm: CertiK
-- Status: Passed
-- Report: [Link]
+No independent security audit or report is verified in this repository. Do not treat the system as audited.
 
 ---
 

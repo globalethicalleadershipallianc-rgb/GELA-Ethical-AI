@@ -1,5 +1,7 @@
 # GELA API Reference v1.0
 
+> **Status: proposed interface only.** No API backend or deployed service is present in this repository. The hostnames, routes, authentication flow, and responses below are illustrative and have not been verified as operational. Do not send real credentials or rely on these examples as a live service.
+
 ---
 
 ## Base URL

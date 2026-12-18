@@ -4,6 +4,8 @@
 
 GELA একটি বৈশ্বিক নৈতিক নেতৃত্ব জোট যা কৃত্রিম বুদ্ধিমত্তা, মানবাধিকার এবং যুদ্ধ প্রতিরোধের মাধ্যমে মানবতার সেবা করে।
 
+> **বাস্তবায়ন-অবস্থা:** এই রিপোজিটরিতে ভিশন, নীতিমালা ও প্রস্তাবিত প্রযুক্তিগত নকশার ডকুমেন্ট রয়েছে। নথিতে বর্ণিত AI agent, API, smart contract, sensor network বা HUMANE system-এর কার্যকর source code এখানে নেই। নিচের প্রযুক্তিগত নথিগুলোকে প্রস্তাব হিসেবে পড়ুন, deployed system-এর বিবরণ হিসেবে নয়।
+
 ---
 
 ## 📚 ডকুমেন্টেশন সূচিপত্র
@@ -12,14 +14,13 @@ GELA একটি বৈশ্বিক নৈতিক নেতৃত্ব �
 |------|----------|------|----------|---------|
 | 01 | 📜 ভিশন স্টেটমেন্ট | `01_Vision_Statement/` | v1.0 | GELA-র লক্ষ্য, মিশন ও মূল্যবোধ |
 | 02 | 📋 হোয়াইটপেপার | `02_White_Paper/` | v1.0 | প্রযুক্তিগত ও সাংগঠনিক কাঠামো |
-| 03 | ⚖️ চার্টার | `03_Charter/` | v1.0 | GELA-র সনদ ও শাসন কাঠামো |
-| 04 | 👥 সদস্যপদ গাইডলাইন | `04_Membership/` | v1.0 | সদস্য ধরন, ফি, সুবিধা |
-| 05 | ⚙️ HUMANE ব্লুপ্রিন্ট | `05_HUMANE_Blueprint/` | v1.0 | যুদ্ধ প্রতিরোধ টেকনিক্যাল আর্কিটেকচার |
-| 06 | 🎓 AGES প্রশিক্ষণ ম্যানুয়াল | `06_AGES_Training/` | v1.0 | নৈতিক নেতৃত্ব ও এআই দায়িত্বশীলতা কোর্স |
+| 03 | ⚖️ চার্টার | `03_Charter/` | v1.0 | প্রস্তাবিত সনদ; ratified নয় |
+| 04 | 👥 সদস্যপদ গাইডলাইন | `04_Membership/` | v1.0 | খসড়া শর্ত; সদস্যপদ খোলা নয় |
+| 05 | ⚙️ HUMANE ব্লুপ্রিন্ট | `05_HUMANE_Blueprint/` | v1.0 | প্রস্তাবিত যুদ্ধ-প্রতিরোধ প্রযুক্তিগত নকশা |
+| 06 | 🎓 AGES প্রশিক্ষণ ম্যানুয়াল | `06_AGES_Training/` | v1.0 | প্রস্তাবিত পাঠ্যক্রম; প্রশিক্ষণ যাচাইকৃত নয় |
 | 07 | 📍 পাইলট প্রোজেক্ট প্ল্যান | `07_Pilot_Plan/` | v1.0 | কক্সবাজার-টেকনাফ সীমান্ত পাইলট |
-| 08 | 💰 ফান্ডিং প্রপোজাল | `08_Funding/` | v1.0 | ফান্ডিং আবেদনের টেমপ্লেট |
 | 09 | 🚀 লঞ্চ ইভেন্ট প্ল্যান | `09_Launch_Plan/` | v1.0 | বৈশ্বিক লঞ্চ ইভেন্ট পরিকল্পনা |
-| 10 | 🔌 API ও স্মার্ট কন্ট্রাক্ট | `10_API_Docs/` | v1.0 | টেকনিক্যাল এপিআই রেফারেন্স |
+| 10 | 🔌 API নকশা | `10_API_Docs/` | v1.0 | প্রস্তাবিত API-এর উদাহরণ; বাস্তব API নয় |
 
 ---
 
@@ -27,34 +28,20 @@ GELA একটি বৈশ্বিক নৈতিক নেতৃত্ব �
 
 ```
 docs/
-├── README.md                          # এই ফাইল
-├── 01_Vision_Statement/
-│   └── GELA_Vision_v1.0.md
-├── 02_White_Paper/
-│   └── GELA_White_Paper_v1.0.md
-├── 03_Charter/
-│   ├── GELA_Charter_v1.0.md           # English
-│   └── GELA_Charter_Bengali_v1.0.md   # বাংলা
-├── 04_Membership/
-│   └── Membership_Guidelines_v1.0.md
-├── 05_HUMANE_Blueprint/
-│   ├── HUMANE_Technical_Blueprint_v1.0.md
-│   └── HUMANE_Architecture_Diagram.md
-├── 06_AGES_Training/
-│   └── AGES_Manual_v1.0.md
-├── 07_Pilot_Plan/
-│   └── Pilot_Project_Plan_v1.0.md
-├── 08_Funding/
-│   └── Funding_Proposal_Template_v1.0.md
-├── 09_Launch_Plan/
-│   └── Launch_Event_Plan_v1.0.md
-├── 10_API_Docs/
-│   ├── API_Reference_v1.0.md
-│   └── Smart_Contract_ABI.json
-└── Appendices/
-    ├── Glossary.md
-    ├── FAQ.md
-    └── Contact_List.md
+├── README.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── 01_Vision_Statement/GELA_Vision_v1.0.md
+├── 02_White_Paper/GELA_White_Paper_v1.0.md
+├── 03_Charter/GELA_Charter_v1.0.md
+├── 04_Membership/Membership_Guidelines_v1.0.md
+├── 05_HUMANE_Blueprint/HUMANE_Technical_Blueprint_v1.0.md
+├── 06_AGES_Training/AGES_Manual_v1.0.md
+├── 07_Pilot_Plan/Pilot_Project_Plan_v1.0.md
+├── 09_Launch_Plan/Launch_Event_Plan_v1.0.md
+├── 10_API_Docs/API_Reference_v1.0.md
+├── Appendices/FAQ.md
+└── Appendices/Glossary.md
 ```
 
 ---
@@ -81,28 +68,17 @@ docs/
 
 ### ডেভেলপারদের জন্য
 - **[HUMANE ব্লুপ্রিন্ট](05_HUMANE_Blueprint/)** — টেকনিক্যাল আর্কিটেকচার বুঝতে
-- **[API রেফারেন্স](10_API_Docs/)** — ইন্টিগ্রেশন তথ্য পেতে
-- **[স্মার্ট কন্ট্রাক্ট ABI](10_API_Docs/Smart_Contract_ABI.json)** — ব্লকচেইন ইন্টারঅ্যাকশনের জন্য
+- **[প্রস্তাবিত API উদাহরণ](10_API_Docs/API_Reference_v1.0.md)** — বাস্তবায়িত নয় এমন API নকশা দেখতে
 
 ### সদস্যদের জন্য
 - **[সদস্যপদ গাইডলাইন](04_Membership/)** — যোগদান ও সুবিধা জানতে
 - **[AGES প্রশিক্ষণ](06_AGES_Training/)** — নৈতিক নেতৃত্ব প্রশিক্ষণ অ্যাক্সেস করতে
 
-### তহবিল সংগ্রহকারীদের জন্য
-- **[ফান্ডিং প্রপোজাল টেমপ্লেট](08_Funding/)** — অর্থ আবেদনের জন্য
-- **[পাইলট প্রোজেক্ট প্ল্যান](07_Pilot_Plan/)** — প্রকল্প পরিকল্পনা দেখতে
-
 ---
 
-## 🧠 কোড মডিউল ও ডকুমেন্টেশনের সম্পর্ক
+## 🧠 Implementation status
 
-| ডকুমেন্ট | কোড মডিউল | সংযোগ |
-|----------|----------|--------|
-| HUMANE ব্লুপ্রিন্ট | `gela_humane/` | সেন্সর, ECE, হার্ডলক, ভেটো টোকেন |
-| চার্টার | `gela_ethics/arbitrator.py` | নৈতিক কার্নেল ও অ্যাক্সিয়াম |
-| সদস্যপদ গাইডলাইন | `gela_humane/veto_token.py` | পিভিটি টোকেন ও ভোটিং |
-| API ডক্স | `gela_humane/api.py` | FastAPI এন্ডপয়েন্ট |
-| AGES ম্যানুয়াল | `gela_ethics/` + `gela_agents/` | নৈতিক এআই প্রশিক্ষণ |
+এই রিপোজিটরিতে `gela_humane/`, `gela_ethics/` বা `gela_agents/` source-code module নেই। API reference-এ দেখানো endpoint-গুলোর backend-ও এখানে নেই। কোনো module বাস্তবায়িত হলে তার source, tests এবং status এই সূচিতে যোগ করা হবে।
 
 ---
 
@@ -118,9 +94,9 @@ docs/
 
 ## 📝 সংস্করণ ও আপডেট
 
-- **সর্বশেষ আপডেট**: ২০২৬-০৬-০৬
+- **সর্বশেষ যাচাইকৃত আপডেট**: ২০২৬-১২-১৮
 - **ডকুমেন্টেশন সংস্করণ**: v1.0
-- **প্রযুক্তি স্ট্যাক**: GELA v1.0, HUMANE v1.0, AGES v1.0
+- **প্রস্তাবিত নকশার সংস্করণ**: HUMANE v1.0, AGES v1.0
 
 ---
 
