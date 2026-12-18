@@ -21,6 +21,7 @@ GELA একটি বৈশ্বিক নৈতিক নেতৃত্ব �
 | 07 | 📍 পাইলট প্রোজেক্ট প্ল্যান | `07_Pilot_Plan/` | v1.0 | কক্সবাজার-টেকনাফ সীমান্ত পাইলট |
 | 09 | 🚀 লঞ্চ ইভেন্ট প্ল্যান | `09_Launch_Plan/` | v1.0 | বৈশ্বিক লঞ্চ ইভেন্ট পরিকল্পনা |
 | 10 | 🔌 API নকশা | `10_API_Docs/` | v1.0 | প্রস্তাবিত API-এর উদাহরণ; বাস্তব API নয় |
+| 11 | 🧪 Verification Core Specification | `11_Verification_Core/` | v0.2 | Offline evidence-based core-এর প্রস্তাবিত design; implementation অনুমোদিত নয় |
 
 ---
 
@@ -40,6 +41,9 @@ docs/
 ├── 07_Pilot_Plan/Pilot_Project_Plan_v1.0.md
 ├── 09_Launch_Plan/Launch_Event_Plan_v1.0.md
 ├── 10_API_Docs/API_Reference_v1.0.md
+├── 11_Verification_Core/PHASE_2_TECHNICAL_SPEC_v0.1.md
+├── 11_Verification_Core/PHASE_2_TECHNICAL_SPEC_v0.2.md
+├── 11_Verification_Core/PHASE_2_DECISION_REGISTER_v0.1.md
 ├── Appendices/FAQ.md
 └── Appendices/Glossary.md
 ```
@@ -69,6 +73,8 @@ docs/
 ### ডেভেলপারদের জন্য
 - **[HUMANE ব্লুপ্রিন্ট](05_HUMANE_Blueprint/)** — টেকনিক্যাল আর্কিটেকচার বুঝতে
 - **[প্রস্তাবিত API উদাহরণ](10_API_Docs/API_Reference_v1.0.md)** — বাস্তবায়িত নয় এমন API নকশা দেখতে
+- **[Phase 2 Technical Specification v0.2](11_Verification_Core/PHASE_2_TECHNICAL_SPEC_v0.2.md)** — সর্বশেষ প্রস্তাবিত offline verification core design; implementation অনুমোদিত নয়
+- **[Phase 2 Decision Register v0.1](11_Verification_Core/PHASE_2_DECISION_REGISTER_v0.1.md)** — Section 13-এর ১৩টি open decision; কোনো সিদ্ধান্ত final নয়
 
 ### সদস্যদের জন্য
 - **[সদস্যপদ গাইডলাইন](04_Membership/)** — যোগদান ও সুবিধা জানতে
@@ -79,6 +85,8 @@ docs/
 ## 🧠 Implementation status
 
 এই রিপোজিটরিতে `gela_humane/`, `gela_ethics/` বা `gela_agents/` source-code module নেই। API reference-এ দেখানো endpoint-গুলোর backend-ও এখানে নেই। কোনো module বাস্তবায়িত হলে তার source, tests এবং status এই সূচিতে যোগ করা হবে।
+
+Phase 2 Technical Specification v0.2 একটি design document মাত্র। এটি source code, implementation বা Phase 2 কাজের অনুমোদন নয়। v0.1 আগের draft হিসেবে সংরক্ষিত।
 
 ---
 
